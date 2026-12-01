@@ -10,7 +10,7 @@ Only the following files need to be executed to train and predict, given that yo
 3. Run "predict.R" to use the model
 
 ![Training accuracy over epochs](example_figures/training_example.png)
-*Figure 1: Training and validation accuracy over 10 epochs for an example with 9 streamers and 9 to 21 VODs (video-on-demand) per streamer.*
+*Figure 1: Training and validation accuracy over 6 epochs for an example with 9 streamers and 9 to 21 VODs (video-on-demand) per streamer.*
 
 
 
