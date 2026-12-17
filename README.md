@@ -59,23 +59,14 @@ Recommended Twitch-chat downloader:
 
 #### My advice is:
 Automate with the help of an AI tool.  
-Use [TwitchDownloaderCLI by lay295](https://github.com/lay295/TwitchDownloader) which requires a lot of setup but you can do syncing of VOD (video-on-demand) links with something similar to this excerpt from my automation, using [yt-dlp](https://github.com/yt-dlp/yt-dlp) for extracting the link with:  
-```bash
-...
-yt-dlp --flat-playlist --print "%(url)s" "https://www.twitch.tv/$streamer/videos" > "$temp_file" 2>/dev/null
-...
-```
-and downloading the messages like this excerpt:  
-```bash
-...
-./TwitchDownloaderCLI chatdownload --id 123456789 -o 612942303_chat.json
-...
-```
+Use [TwitchDownloaderCLI by lay295](https://github.com/lay295/TwitchDownloader) 
+Automation, using [yt-dlp](https://github.com/yt-dlp/yt-dlp) for extracting the links of VODs. 
+
 * Do not save usernames or permanently store chat messages after training. 
 
 ##### Needed:
 
-Find out how to install keras on your device for R, depending on if you have GPU or only CPU. Ask an AI.
+Find out how to install keras on your device for R, depending on if you have GPU or only CPU.
 
 ```r
 install_keras( 
