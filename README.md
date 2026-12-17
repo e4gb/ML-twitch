@@ -51,7 +51,7 @@ no*
 ### If you want to train your own model
 Recommended Twitch-chat downloader: 
 * "TwitchDownloader" (Copyright (©) lay295).
-* Limited use website but best for easy prediction test [twitchchatdownloader](https://www.twitchchatdownloader.com).
+* Limited use website for fast prediction test [twitchchatdownloader](https://www.twitchchatdownloader.com). Recommended is still lay295. 
 * Consider [Twitch TOS](https://legal.twitch.com/en/legal/terms-of-service/) 
 	* Section 7: "(d) use of any data mining, robots, or similar data gathering or extraction methods; (e) downloading (except page caching) of any portion of the Twitch Services, the Materials, or any information contained in them, except as expressly permitted on the Twitch Services"
 	* Section 10: access any website, server, ... by Twitch, ..., by means of any robot, spider, scraper, crawler, or other automated means for any purpose
